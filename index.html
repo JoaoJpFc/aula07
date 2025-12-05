@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="./script.js" defer></script>
+    <link rel="stylesheet" href="/style.css" />
+    <title>Pedidos</title>
+  </head>
+  <body>
+     <form action="">
+      <fieldset action="fieldset-cliente">
+        
+        <section>
+        <label for="nome-cliente">Nome do cliente:</label>
+        <input type="text" id="nome-cliente" min="2" required />
+            
+         <label for="cpf">CPF:</label>
+        <input type="number" min="11" max="11" id="cpf" required />
+        </section>
+
+       </fieldset>
+       
+
+       <fieldset action="fieldset-endereco">
+      
+        <label for="cep">CEP:</label>
+        <input type="number" min="8" max="8" id="cep" required />
+
+        <label for="endereço">Endereço:</label>
+        <input type="text" min="5" id="endereço" required />
+
+        <label for="mumero">Número:</label>
+        <input type="number" min="1" id="numero" required />
+
+        <label for="logradouro">Logradouro:</label>
+        <input type="text" id="logradouro" required />
+
+        <label for="complemento">Complemento:</label>
+        <input type="text" id="complemento" required />
+
+         <label for="bairro">Bairro:</label>
+        <input type="text" step="0.1" id="bairro" required />
+
+        <label for="cidade">Cidade:</label>
+        <input type="text" step="0.1" id="cidade" required />
+
+        <label for="uf">UF:</label>
+        <input type="text" step="0.1" id="uf" required />
+        
+
+        
+        <label for="item">Digite o item:</label>
+        <input type="text" step="0.1" id="item" required />
+        <label for="valor">Valor:</label>
+        <input type="Number" min="1" id="valor" required />
+        <button>Adicionar</button>
+        <p id="Add"></p>
+      </fieldset>
+    </form>
+  </body>
+</html>
